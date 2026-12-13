@@ -5,7 +5,6 @@
 
 > URL을 입력하면 동영상을 다운받을 수 있는 GUI 기반 프로그램
 
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.7%2B-blue.svg)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows-blue.svg)](#)
 
@@ -383,7 +382,7 @@ yt-dlp -U
 
 ## 📝 라이선스
 
-MIT License - 자유롭게 사용, 수정, 배포 가능
+프로젝트 자체 소스는 MIT로 표기되어 있습니다. 외부 구성 요소는 아래 설명을 참고하세요.
 
 ---
 
@@ -407,3 +406,7 @@ MIT License - 자유롭게 사용, 수정, 배포 가능
 **마지막 업데이트**: 2026년 1월 22일  
 **현재 버전**: v1.1  
 **상태**: ✅ 완성 및 배포 준비 완료
+
+## 라이선스 표기와 실행 파일 배포
+
+README의 MIT 표기는 프로젝트 자체 소스에 관한 것이며, PyQt6·yt-dlp 등 외부 구성 요소를 포함한 배포물에는 각각의 라이선스가 적용됩니다. PyQt6를 동봉한 실행 파일은 [PyQt 배포 조건](https://www.riverbankcomputing.com/software/pyqt/)과 해당 빌드의 소스·고지 제공 요건을 확인한 뒤 배포하세요. 권한이 있는 영상만 다운로드하세요.
